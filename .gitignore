@@ -1,4 +1,11 @@
 *.csv
+*.CSV
+*.doc
+*.docx
+*.db
 *.env
 *.zip
 .directory
+*.pdf
+*.xlsx
+*.txt
